@@ -1,0 +1,18 @@
+# Build output (rebuild from source instead of committing it)
+*.o
+*.out
+a.out
+*.exe
+*.class
+*.war
+build/
+dist/
+
+# IDE and editor files
+nbproject/private/
+.idea/
+.vscode/
+*~
+*.swp
+.DS_Store
+Thumbs.db

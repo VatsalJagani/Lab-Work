@@ -1,8 +1,0 @@
-package pack1.p;
-class C
-{
-	public void dispC()
-	{
-		System.out.println("in Class C");
-	}
-}

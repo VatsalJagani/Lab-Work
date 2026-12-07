@@ -1,8 +1,0 @@
-package pack3;
-class D
-{
-	public void dispD()
-	{
-		System.out.println("in Class D");
-	}
-}
